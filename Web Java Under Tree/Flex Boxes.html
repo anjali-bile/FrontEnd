@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Flex Boxes</title>
+	<style type="text/css">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		body{
+			background: linear-gradient(yellowgreen,skyblue);
+		}
+	    .content{
+    	width: 50%;
+    	height: 400px;
+    	background: lightsteelblue;
+    	border-radius: 100%;
+    	position: absolute;
+    	top: 100px;
+    	left: 300px;
+    	animation-name: demo;
+    	animation-duration: 5s;
+    	animation-iteration-count: 4;
+      }
+    @keyframes demo{
+    from{
+    	    width: 50px;
+    		background: linear-gradient(yellowgreen,skyblue);
+    	}
+    	to{
+    		width: 200px;
+    		background: radial-gradient(yellowgreen,lightpink);
+    	}
+    }
+   demo:hover{
+   	     animation-play-state: pause;
+   }
+
+	</style>
+</head>
+<body>
+	<div class="content">
+	<div class="box"></div>
+	<div class="box"></div>
+	<div class="box"></div>
+	<div class="box"></div>
+	<div class="box"></div>
+	<div class="box"></div>
+	<div class="box"></div>
+	<div class="box"></div>
+	<div class="box"></div>
+</div>
+
+</body>
+</html>

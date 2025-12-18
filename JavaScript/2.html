@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<style type="text/css">
+		.c{
+			border: 3px solid black;
+			height: 300px;
+			width: 500px;
+			background-color: white;
+		}
+		#tj{
+			height: 300px;
+			width:500px;
+			display: none;
+		}
+		#rf{
+			font-size: 115px;
+
+
+		}
+		#rt{
+			font-size: 75px;
+		}
+	</style>
+</head>
+<body>
+	<div class="c">
+		<h1 id="rf">
+		</h1>
+		<h1 id="rt">Coming Soon....</h1>
+		<video id="tj"controls autoplay src="rocket.mp4.mp4"></video>
+	</div>
+
+</body>
+<script type="text/javascript">
+	var count = 10
+	setInterval(
+		function name() {
+			count--;
+			document.getElementById("rf").innerHtml = count;
+
+			
+		}
+
+</script>
+</html>

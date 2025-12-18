@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Form</title>
+	<style type="text/css">
+		body{
+			margin: 0;
+			background-image: url("https://wallpapercave.com/wp/wp2036907.jpg");
+			background-size: cover;
+
+		}
+		input,textarea{
+			display: block;
+		}
+		input[type="radio"],input[type="submit"],input[type="reset"]{
+			display: inline-block;
+          }
+		label{
+			display: block;
+			font-weight: 700;
+         }
+		span{
+			font-size: 20px;
+		}
+		#MyForm{
+			border: 5px solid #000;
+			width: 40%;
+			box-shadow: inset 0px 1px 15px 9px #fdfdfd;
+			padding: 50px;
+			margin-left: 70px;
+			margin-top: 70px;
+			font-size: 25px;
+			background: #0094a594;
+			border-radius: 20px;
+		}
+		.mandatory{
+			color: red;
+		}
+		.img{
+
+			position: relative;
+			bottom: 350px;
+			left: 350px;
+			height: 50px;
+		}
+		h3{
+			color: darkblue;
+		}
+
+		
+	</style>
+</head>
+<body>
+	<form action="text" method="POST" id="MyForm">
+		<h3><center>STUDENT FORM</center></h3>
+		
+		<ul type="square">
+		<li><label>First Name:<sup class="mandatory">*</sup></label></li>
+		<input type="text" placeholder="Enter First Name" name="fname">
+		<li><label>Last Name:</label></li>
+		<input type="text" placeholder="Enter Last Name"  name="Lname">
+		<li><label>Email:</label></li>
+		<input type="text" placeholder="Enter Email Id Here" name="emailId">
+		<li><label>Mobile NO:</label></li>
+		<select><option>99999</option> 
+			<option>77777</option>
+			<option>55555</option>
+			<option>44444</option></select>
+		<li><label>Gender:</label></li>
+		<input type="radio" name="gender"><span>Male</span>
+		<input type="radio" name="gender"><span>Female</span>
+		<input type="radio" name="gender"><span>Other</span>
+		<li><label>Address:</label></li>
+		<textarea placeholder="Enter Address Here"></textarea>
+		<input type="Submit" value="Register">
+		<input type="Reset">
+	</ul>
+	<div class="img">
+		<img src="https://pngimg.com/uploads/student/student_PNG62524.png" width="200px" height="190px">
+	</div>
+	</form>
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Set Wallpepar</title>
+    <style>
+        .c1 {
+            background-color: white;
+            border-radius: 34px;
+            transform: translate(626px, -282px);
+            border: 11px solid black;
+            height: 405px;
+            width: 225px;
+            overflow-y: scroll;
+        }
+
+        #img {
+            border-radius: 12px;
+            transform: translate(699px, -701px);
+        }
+
+        .img1 {
+            transform: translate(1px, 0px);
+        }
+
+        .bottom {
+            transform: translate(663px, 76px);
+        }
+
+        .bb {
+            border-radius: 1px 1px 9px 9px;
+            background-color: black;
+            border: 2px solid black;
+            transform: translate(-34px, -410px);
+            height: 16px;
+            width: 233px;
+        }
+
+
+        #btn {
+            background-color: black;
+            transform: translate(-1px, -426px);
+            display: inline;
+            border-radius: 29px;
+            margin-right: 30px;
+            color: white;
+            font-size: 12px;
+        }
+
+        #phone {
+            transform: translate(628px, -306px);
+            z-index: 999;
+        }
+
+        .dis {
+            border-radius: 27px;
+            transform: translate(623px, 143px);
+            border: 11px solid black;
+            height: 405px;
+            width: 225px;
+        }
+
+        .phone {
+            display: none;
+            height: 402px;
+            border-radius: 16px;
+            margin-top: 0px;
+            width: 228px;
+        }
+
+        h3 {
+            color: white;
+            transform: translate(75px, -365px);
+        }
+
+        #top {
+            font-size: 81px;
+            transform: translate(10px, -477px);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="c">
+        <div class="dis" id="hidden">
+            <img class="phone" id="f1" src="script image/img1.jpeg" alt="">
+            <img class="phone" id="f2" src="script image/img2.jpeg" alt="">
+            <img class="phone" id="f3" src="script image/reality.png" alt="">
+            <img class="phone" id="f4" src="script image/java under tree@123.jpg" alt="">
+            <img class="phone" id="f5" src="script image/img3.jpeg" alt="">
+            <img class="phone" id="f6" src="script image/img4.jpeg" alt="">
+            <img class="phone" id="f7" src="script image/img5.jpeg" alt="">
+            <img class="phone" id="f8" src="script image/img6.jpeg" alt="">
+            <img class="phone" id="f9" src="script image/img7.jpeg" alt="">
+            <img class="phone" id="f10" src="script image/img8.jpeg" alt="">
+            <img class="phone" id="f11" src="script image/img9.jpeg" alt="">
+            <img class="phone" id="f12" src="script image/img10.jpeg" alt="">
+            <div class="subdis">
+                <h3>9:41AM <br> Sunday </h3>
+                <img id="top" src="Script Image/new-removebg-preview (1).png" alt="" width="205px" height="45px">
+            </div>
+        </div>
+        <div class="c1" id="c1">
+            <div id="cmain">
+                <img class="img1" id="img1" src="Script Image/img1.jpeg" onclick="dis1()" height="100px" width="100px">
+                <img class="img1" id="img2" src="Script Image/img2.jpeg" onclick="dis2()" height="100px" width="100px">
+                <br>
+                <img id="img1" id="img11" src="Script Image/reality.png" onclick="dis3()" height="100px" width="100px">
+                <img class="img1" id="img12" src="Script Image/java under tree@123.jpg" onclick="dis4()" height="100px"
+                    width="100px">
+                <br>
+                <img class="img1" id="img3" src="Script Image/img3.jpeg" onclick="dis5()" height="100px" width="100px">
+                <img class="img1" id="img4" src="Script Image/img4.jpeg" onclick="dis6()" height="100px" width="100px">
+                <br>
+                <img class="img1" id="img5" src="Script Image/img5.jpeg" onclick="dis7()" height="100px" width="100px">
+                <img class="img1" id="img6" src="Script Image/img6.jpeg" onclick="dis8()" height="100px" width="100px">
+                <br>
+                <img class="img1" id="img7" src="Script Image/img7.jpeg" onclick="dis9()" height="100px" width="100px">
+                <img class="img1" id="img8" src="Script Image/img8.jpeg" onclick="dis10()" height="100px" width="100px">
+                <br>
+                <img class="img1" id="img9" src="Script Image/img9.jpeg" onclick="dis11()" height="100px" width="100px">
+                <img class="img1" id="img10" src="Script Image/img10.jpeg" onclick="dis12()" height="100px"
+                    width="100px">
+
+            </div>
+        </div>
+        <img id="img" src="Script Image/top bar.png" alt="" height="20px" width="100px">
+        <div class="bottom">
+            <div class="bb"></div>
+            <input type="submit" id="btn" onclick="show1()" value="<">
+            <input type="submit" id="btn" onclick="hide()" value="Change">
+            <input type="submit" value=">" id="btn" onclick="next()">
+        </div>
+    </div>
+
+    <script>
+        function hide() {
+            var a = document.getElementById("f1").style.display = "none"
+            var a = document.getElementById("f2").style.display = "none"
+            var a = document.getElementById("f3").style.display = "none"
+            var a = document.getElementById("f4").style.display = "none"
+            var a = document.getElementById("f5").style.display = "none"
+            var a = document.getElementById("f6").style.display = "none"
+            var a = document.getElementById("f7").style.display = "none"
+            var a = document.getElementById("f8").style.display = "none"
+            var a = document.getElementById("f9").style.display = "none"
+            var a = document.getElementById("f10").style.display = "none"
+            var a = document.getElementById("f11").style.display = "none"
+            var a = document.getElementById("f12").style.display = "none"
+        }
+        function next() {
+            document.getElementById("hidden").style.display = "block"
+            document.getElementById("c1").style.opacity = "0"
+        }
+        function show1() {
+            document.getElementById("c1").style.opacity = "1"
+            document.getElementById("c1").style.backgroundColor = "white"
+        }
+        function dis1() {
+            document.getElementById("c1").style.opacity = "0"
+            document.getElementById("f1").style.display = "block"
+        }
+        function dis2() {
+            document.getElementById("c1").style.opacity = "0"
+            document.getElementById("f2").style.display = "block"
+        }
+        function dis3() {
+            document.getElementById("c1").style.opacity = "0"
+            document.getElementById("f3").style.display = "block"
+        }
+        function dis4() {
+            document.getElementById("c1").style.opacity = "0"
+            document.getElementById("f4").style.display = "block"
+        }
+        function dis5() {
+            document.getElementById("c1").style.opacity = "0"
+            document.getElementById("f5").style.display = "block"
+        }
+        function dis6() {
+            document.getElementById("c1").style.opacity = "0"
+            document.getElementById("f6").style.display = "block"
+        }
+        function dis7() {
+            document.getElementById("c1").style.opacity = "0"
+            document.getElementById("f7").style.display = "block"
+        }
+        function dis8() {
+            document.getElementById("c1").style.opacity = "0"
+            document.getElementById("f8").style.display = "block"
+        }
+        function dis9() {
+            document.getElementById("c1").style.opacity = "0"
+            document.getElementById("f9").style.display = "block"
+        }
+        function dis10() {
+            document.getElementById("c1").style.opacity = "0"
+            document.getElementById("f10").style.display = "block"
+        }
+        function dis11() {
+            document.getElementById("c1").style.opacity = "0"
+            document.getElementById("f11").style.display = "block"
+        }
+        function dis12() {
+            document.getElementById("c1").style.opacity = "0"
+            document.getElementById("f12").style.display = "block"
+        }
+    </script>
+    </script>
+</body>
+</html>

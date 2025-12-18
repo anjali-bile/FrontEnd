@@ -1,0 +1,39 @@
+
+
+	body{
+		background: linear-gradient(lightpink,#fff,cyan);
+		background-attachment: fixed;
+	}
+	.box{
+		height: 50px;
+		text-align: center;
+	    border-radius: 20px;
+		margin-top: 40px;
+		margin-left: 500px;
+		box-shadow: 0 0 10px 10px white;
+
+
+	}
+	img{
+		position: absolute;
+		top: 10px;
+    left: 100px;
+		
+	}
+
+	
+	.box1{
+
+		height: 50px;
+		background: pink;
+		border: 1px solid blue;
+
+	}
+	.box2{
+		
+		height: 50px;
+		border: 1px solid blue;
+
+
+		
+	}

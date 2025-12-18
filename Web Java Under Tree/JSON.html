@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>JSON:JavaScript Object Notation</title>
+</head>
+<body>
+	<script type="text/javascript">
+		
+		var a = { "id" :101,"Name":"Anjali","pin" :413307,"CityName":"Sangola"};
+		document.write(a.CityName)
+
+        var b = {"Name":"Anjali","Email":"XYZ"}
+		var data = JSON.stringify(b);
+		document.write(data);
+
+		// var c = {"Name":"Anjali","Email":"XYZ"}
+		// var data = JSON.parse(c);
+		// document.write(data.Email);
+
+		const text = ["abc","pqr"];
+		const data = JSON.parse(text);
+
+	</script>
+
+</body>
+</html>

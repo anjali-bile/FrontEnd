@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<style type="text/css">
+		body{
+			background: #0f1111a3;
+		}
+		.main{
+			display: flex;
+			justify-content: space-evenly;
+		}
+		#main1{
+			
+		}
+		#img2{
+			position: absolute;
+			    top: 175px;
+                     left: 360px;
+                     display: none;
+
+		}
+		#head{
+			
+          font-style: oblique;
+          font-size: 44px;
+          position: absolute;
+          top: 90px;
+          left: 526px;
+          text-shadow: 2px -3px 11px white;
+          font-weight: 1000;
+          text-decoration: underline;
+}
+	</style>
+</head>
+<body>
+	
+	<div class="main" >
+
+     
+        <div>
+        	<h1 id="head">Check Wallpaper </h1>
+       
+          
+           <img id="img2" src="../ob.jpeg" width="700px" height="680px">
+</div>
+  <div class="box">
+	
+     <img onclick="show()" src="F:\Rohan P\-1_orig.jpg" width="100px" height="100px">
+    </div>
+
+     <div class="box">
+	
+     <img onclick="show1()" src="rx.jpg" width="100px" height="100px">
+    </div>
+<div class="box">
+
+     <img onclick="show2()" src="shiv.jpg" width="100px" height="100px">
+    </div>
+  <div class="box">
+		<img onclick="show3()"  src="shiv1.jpg" width="100px" height="100px">
+      </div>
+<div class="box">
+		<img onclick="show4()"  src="rw.jpg" width="100px" height="100px">
+     </div>
+  <div class="box">
+		<img onclick="show5()" src="rwc.jpeg" width="100px" height="100px">
+     </div>
+     <div class ="box">
+		<img onclick="show6()" src="c.jpg" width="100px" height="100px">
+     </div>
+   
+     </div>
+
+
+
+
+<script type="text/javascript">
+	
+	 function show(){
+		var r= document.getElementById("img2");
+		var s= r.setAttribute("src","-1_orig.jpg")
+		r.style.display="block"
+		
+
+	}
+
+	 function show1(){
+		var r= document.getElementById("img2");
+		var s= r.setAttribute("src","rx.jpg")
+		r.style.display="block"
+		
+
+	}
+	
+	 function show2(){
+		var r= document.getElementById("img2");
+		var s= r.setAttribute("src","shiv.jpg")
+		r.style.display="block"
+		
+
+	}
+	 function show3(){
+		var r= document.getElementById("img2");
+		var s= r.setAttribute("src","shiv1.jpg")
+		r.style.display="block"
+		
+
+	}
+	 function show4(){
+		var r= document.getElementById("img2");
+		var s= r.setAttribute("src","rw.jpg")
+		r.style.display="block"
+		
+
+	}
+	 function show5(){
+		var r= document.getElementById("img2");
+		var s= r.setAttribute("src","rwc.jpeg")
+		r.style.display="block"
+		
+
+	}
+	 function show6(){
+		var r= document.getElementById("img2");
+		var s= r.setAttribute("src","c.jpg")
+		r.style.display="block"
+		
+
+	}
+
+
+</script>
+</body>
+</html>

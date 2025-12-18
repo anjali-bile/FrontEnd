@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+	<title></title>
+</head>
+<body>
+	<form id="basicForm" action="" method="POST">
+		<label for="name">Name<span>(required,atleast 3 characters)</span></label>
+		<input type="name" name="name" minlength="5" type="text" required>
+	<script type="text/javascript">
+		$(document).ready(function(){
+			$("#basicForm").validate();
+
+		});
+	</script>
+
+</body>
+</html>

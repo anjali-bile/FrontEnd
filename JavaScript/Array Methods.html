@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Array Methods</title>
+</head>
+<body>
+	<script type="text/javascript">
+	    //push(),pop(),shift(),unshift(),sort(),slice(),splice(),reverse(),concat(),indexOf(),find(),forEach(),includes(),indexOf(),lastIndexOf()
+
+      
+      	var a = [10,20]; //push-add value at end
+      	console.log(a);
+      	a.push(30)
+      	console.log(a);
+
+      	var a = [10,20]; //pop-remove value at end
+      	console.log(a);
+      	a.pop()
+      	console.log(a);
+
+      	var a = [10,20]; //shift-remove value at first
+      	console.log(a);
+      	a.shift()
+      	console.log(a);
+
+      	var a = [10,20]; //unshift-add value at first
+      	console.log(a);
+      	a.unshift()
+      	console.log(a);
+
+      	var a = [10,20]; 
+      	console.log(a);
+      	var b= a.indexOf(20)
+      	console.log(b);
+
+      	var a = [10,20,50,30]; //
+      	console.log(a);
+      	var b = a.sort();
+      	console.log(b);
+
+      	var a = [10,20,50,30]; //convert array into string
+      	console.log(a);
+        var b = a.toString();
+      	console.log(b);	
+
+      	var a = [10,20,50,30];
+      	console.log(a);
+      	var b = a.join("-");
+      	console.log(b);
+
+        var a = [10,20,50,30]; 
+      	console.log(a);
+      	var b = a.slice(2,3);
+      	console.log(b);
+
+        var a = [10,20,50,30]; 
+      	console.log(a);
+      	var b = a.splice(5,0,"Sam",10,88);
+      	console.log(b);
+
+      	var a = [10,20,50,30]; 
+      	var b = 10
+
+      	var c = Array.isArray(a)
+      	var d = Array.isArray(b)
+
+        console.log(c);
+      	console.log(d);
+
+
+
+
+        
+
+        
+      </script>
+
+</body>
+</html>

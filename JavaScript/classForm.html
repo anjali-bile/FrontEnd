@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>JavaScript</title>
+
+	<script type="text/javascript" src="form_data.js"></script>
+
+     <style type="text/css">
+
+		input{
+			display: block;
+		}
+
+		input[type=submit]{
+			margin-top: 5px;
+		}
+
+		.box{
+			border: 2px solid #dddddd;
+			margin: 20px;	
+			padding: 30px;
+			width: 24%;
+			background: #dddddd;
+		}
+
+		#nameMsg{
+			font-size: 13px;
+			margin-bottom: 5px;
+			margin-top: 0;
+			color: red;
+			display: none;
+		}
+
+		label{
+ 			margin-top: 5px;
+ 			display: block;
+		}
+
+	</style>
+
+</head>
+<body>
+
+	<div class="box">
+
+		<form action="#"> 
+
+			<label>Name</label>
+			<input type="text" id="name" placeholder="Enter Name">
+
+			<label>Password</label>
+			<input type="password" id="pwd" placeholder="Enter Password">
+
+			<label>Birth Date</label>
+			<input type="date" id="dob">
+
+			<label>Mobile</label>
+			<input type="text" id="mobile" placeholder="Enter mobile">
+
+			<label>Email</label>
+			<input type="email" id="emailId" placeholder="Enter Email Here">
+
+			<label>Pin Code</label>
+			<input type="text" id="pin" placeholder="Enter Pincode Here" maxlength="6" minlength="6">
+
+			<label>Courses</label>
+			<select id="course">
+				<option selected disabled>Select Course Name</option>
+				<option value="HTML"> HTML</option>
+				<option value="CSS"> CSS </option>
+				<option value="JAVASCRIPT"> JAVASCRIPT </option>
+				<option value="JAVA"> JAVA </option>
+				<option value="ADVANCE JAVA"> ADVANCE JAVA </option>
+			</select>
+
+			<input type="submit" value="Register" onclick="register()">
+
+		</form>
+
+	</div>
+
+	<div class="box">
+
+		<h1 id="showName"></h1>
+		<h1 id="showPwd"></h1>
+		<h1 id="showDOB"></h1>
+		<h1 id="showMob"></h1>
+		<h1 id="showEmail"></h1>
+		<h1 id="showPin"></h1>
+		<h1 id="showCourse"></h1>
+
+	</div>
+
+</body>
+</html>

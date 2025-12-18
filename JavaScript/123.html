@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<style type="text/css">
+		.c{
+			display: flex;
+		    justify-items: center;
+			width: 500px;
+			height: 100px;
+			margin-left: 100px;
+			margin-top: 100px;
+		}
+		body{
+			background: lightsteelblue;
+		}
+		.box{
+			height: 300px;
+			border: 2px solid black;
+			margin-top: 20px;
+			box-shadow:10px 10px gray inset;
+		} 
+		#heading{
+			display: none;
+		}
+
+	</style>
+</head>
+<body>
+	<div>
+		<div class="c">
+			<img src="taj.jpg" id="img1">
+			<img src="christ.jpg" onclick="show2()" id="img2">
+			<img src="china wall.jpg" onclick="show3()" id="img3">
+			<img src="colosseum.jpg" onclick="show4()" id="img4">
+			<img src="peru.jpg" onclick="show5()"id="img5">
+			<img src="petra.jpg" onclick="show6()"id=img6>
+			<img src="chichen-itza.jpg" onclick="show7()"id="img7">
+		</div>
+		<div class="box">
+		
+        <div id="heading">
+        	<h1 id="head1">Taj Mahal,Agra India</h1>
+        	<h1 id="head2">Rio De Janerio,Brazil</h1>
+        	<h1 id="head3">The Great Wall Of China</h1>
+        	<h1 id="head4">Colosseum,Rome Itly</h1>
+        	<h1 id="head5">Machu Picchu Cuzco Region,Peru</h1>
+        	<h1 id="head6">Petra Ma'an Jorden Petra</h1>
+        	<h1 id="head7">Chichen-itza,Yucatan Maxico</h1>
+
+        </div>
+    </div>
+</div>
+<script type="text/javascript">
+	function show1() {
+	
+	var a = document.getElementById("img1")
+	var b = a.document.getElementById("head1").style.display="block"
+}
+function show2() {
+	
+	var a = document.getElementById("img2")
+	var b = a.document.getElementById("head2").style.display="block"
+}
+function show3() {
+	
+	var a = document.getElementById("img3")
+	var b = a.document.getElementById("head3").style.display="block"
+}
+function show4() {
+	
+	var a = document.getElementById("img4")
+	var b = a.document.getElementById("head4").style.display="block"
+}
+function show5() {
+	
+	var a = document.getElementById("img5")
+	var b = a.document.getElementById("head5").style.display="block"
+
+}
+function show6() {
+	
+	var a = document.getElementById("img6")
+	var b = a.document.getElementById("head6").style.display="block"
+
+}
+function show7() {
+	
+	var a = document.getElementById("img7")
+	var b = a.document.getElementById("head7").style.display="block"
+
+}
+
+
+
+
+
+
+		
+	</script>
+
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Form</title>
+	<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+	<style type="text/css">
+
+		body{
+			margin: 0;
+			background: lightblue;
+			}
+		input,textarea{
+			display: block;
+			margin-bottom: 5px;
+			padding: 7px 3px;
+
+		}
+		input[type="radio"],input[type="submit"],input[type="reset"]{
+			display: inline-block;
+			margin-bottom: 5px;
+		}
+        label{
+			display: inline;
+			margin-top: 10px;
+			font-weight: 600;
+		}
+        span{
+			font-size: 15px;
+		}
+        #myForm{
+			border: 2px solid #000;
+			width: 16%;
+			padding: 15px 10px 15px 15px;
+			margin: 50px auto;
+			background: #ffffff45;
+			box-shadow: 0 0 10px 1px #000;
+		}
+        .mandatory{
+			color: red;
+		}
+
+	</style>
+
+</head>
+<body>
+
+	<form action="test" method="POST" id="myForm">
+
+		<label>First Name:<span></label>
+		<input type="text" id="name"placeholder="Enter First Name" name="fName" onclick="Enter()" required>
+
+		<label>Last Name:</label>
+		<input type="text" id="Lname"placeholder="Enter Last Name" name="lName" required>
+
+		<label>DOB</label>
+		<input type="date" id="dob">
+
+		<label>Email Id:<sup class="mandatory">*</sup></label>
+		<input type="email" id="Email" placeholder="Enter Email here" name="emailId">
+
+		<label>Contact No:</label>
+		<input type="text" id="Contact" placeholder="Enter Contact Here" name="contactNo">
+
+		<label>City:</label>
+		<input type="text" id="Cname" placeholder="Enter City Name" name="City Name">
+
+	    <label>PinCode:</label>
+	    <input type="text" id="Pin" placeholder="Enter PinCode" name="pincode">
+
+		<label>Gender:</label>
+		<input type="radio" name="gender" checked><span>Male</span>
+		<input type="radio" name="gender"><span>Female</span>
+		<!-- <input type="radio" name="gender"><span>Other</span> -->
+
+		<label>Address:</label>
+		<textarea placeholder="enter address here...." id="add"></textarea>
+
+		<input type="submit" id="sub"value="Register" style="background:green">
+		<input type="reset" id="res"style="background: orange;">
+
+	</form>
+	<script type="text/javascript">
+		$(document).ready(function() {
+			
+			 $("#MyForm").validate();
+			
+		})
+	</script>
+
+
+</body>
+</html>
